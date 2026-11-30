@@ -104,8 +104,8 @@ public class Message {
 public class ActorSystem {
     public void startActor(Actor actor) {
         String actorId = "actor-" + idCounter.incrementAndGet(); // Generate a new and unique ID
-        actor.setActorId(actorId); // assign the actor it's ID
-        actorRegister.put(actorId, actor); // Register and save the actor with it's ID
+        actor.setActorId(actorId); // assign the actor its ID
+        actorRegister.put(actorId, actor); // Register and save the actor with its ID
         executor.submit(actor); // Run the actor in a thread
     }
     public Actor getActorById(String actorId) {
