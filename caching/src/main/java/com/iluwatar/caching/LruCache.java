@@ -151,6 +151,9 @@ public class LruCache {
       setHead(old);
     } else {
       var newNode = new Node(userId, userAccount);
+      if (capacity <= 0) {
+        return;
+      } /* prevents end.userId from crashing due to NullPointerException */
       if (cache.size() >= capacity) {
         LOGGER.info("# Cache is FULL! Removing {} from cache...", end.userId);
         cache.remove(end.userId); // remove LRU data from cache.
@@ -201,7 +204,7 @@ public class LruCache {
    * @return {@link UserAccount}
    */
   public UserAccount getLruData() {
-    return end.userAccount;
+    return end != null ? end.userAccount : null; /* prevents null pointer exception  */
   }
 
   /** Clear cache. */
@@ -233,12 +236,8 @@ public class LruCache {
    */
   public void setCapacity(final int newCapacity) {
     if (capacity > newCapacity) {
-      // Behavior can be modified to accommodate
-      // for decrease in cache size. For now, we'll
       clear();
-      // just clear the cache.
-    } else {
-      this.capacity = newCapacity;
     }
+    this.capacity = newCapacity;
   }
 }
