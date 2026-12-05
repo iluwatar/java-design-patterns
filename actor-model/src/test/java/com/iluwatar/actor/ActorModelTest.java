@@ -49,7 +49,7 @@ public class ActorModelTest {
     system.startActor(srijan);
     system.startActor(ansh);
 
-    // Ansh recieves a message from Srijan
+    // Ansh receives a message from Srijan
     ansh.send(new Message("Hello ansh", srijan.getActorId()));
 
     // Wait briefly to allow async processing

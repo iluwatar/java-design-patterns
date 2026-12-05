@@ -79,7 +79,7 @@ public class DatabaseService {
   }
 
   /**
-   * Initaites startup sequence and executes the query {@link
+   * Initiates startup sequence and executes the query {@link
    * DatabaseService#CREATE_BINARY_SCHEMA_DDL} if {@link DatabaseService#dataTypeDb} is binary else
    * will execute the query {@link DatabaseService#CREATE_TEXT_SCHEMA_DDL}.
    *
