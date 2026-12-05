@@ -29,7 +29,7 @@ package com.iluwatar.daofactory;
  * factories for different data sources types (e.g., H2, Mongo, FlatFile).
  *
  * <p>This class follows the Abstract Factory design pattern, allowing applications to retrieve the
- * approriate DAO implementation without being tightly coupled to a specific data source.
+ * appropriate DAO implementation without being tightly coupled to a specific data source.
  *
  * @see H2DataSourceFactory
  * @see MongoDataSourceFactory
