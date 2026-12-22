@@ -141,7 +141,7 @@ Use the Object Mother pattern when
 
 ## Object Mother Pattern Java Tutorials
 
-* [What is an ObjectMother? (Stack Overflow)](http://stackoverflow.com/questions/923319/what-is-an-objectmother)
+* [What is an ObjectMother? (Stack Overflow)](https://stackoverflow.com/questions/923319/what-is-an-objectmother)
 * [Object Mother (c2wiki)](http://c2.com/cgi/wiki?ObjectMother)
 * [Test Data Builders: an alternative to the Object Mother pattern (Nat Pryce)](http://www.natpryce.com/articles/000714.html)
 
