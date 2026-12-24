@@ -109,7 +109,7 @@ en una aplicación de agencia de viajes, lo que mejora la fiabilidad y la eficac
 
 ## Credits
 
-* [Answer by David Brown](http://stackoverflow.com/questions/923319/what-is-an-objectmother) a la pregunta de
-  stackoverflow: [What is an ObjectMother?](http://stackoverflow.com/questions/923319/what-is-an-objectmother)
+* [Answer by David Brown](https://stackoverflow.com/questions/923319/what-is-an-objectmother) a la pregunta de
+  stackoverflow: [What is an ObjectMother?](https://stackoverflow.com/questions/923319/what-is-an-objectmother)
 * [c2wiki - Object Mother](http://c2.com/cgi/wiki?ObjectMother)
 * [Nat Pryce - Test Data Builders: an alternative to the Object Mother pattern](http://www.natpryce.com/articles/000714.html)
