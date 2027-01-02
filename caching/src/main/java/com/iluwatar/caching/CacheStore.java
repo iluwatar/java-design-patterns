@@ -125,6 +125,9 @@ public class CacheStore {
     }
     LOGGER.info("# Not found in Cache!");
     UserAccount userAccount = dbManager.readFromDb(userId);
+    if (cache.isDisabled()) {
+      return userAccount;
+    }
     if (cache.isFull()) {
       LOGGER.info("# Cache is FULL! Writing LRU data to DB...");
       UserAccount toBeWrittenToDb = cache.getLruData();
@@ -140,6 +143,10 @@ public class CacheStore {
    * @param userAccount {@link UserAccount}
    */
   public void writeBehind(final UserAccount userAccount) {
+    if (cache.isDisabled()) {
+      dbManager.upsertDb(userAccount);
+      return;
+    }
     if (cache.isFull() && !cache.contains(userAccount.getUserId())) {
       LOGGER.info("# Cache is FULL! Writing LRU data to DB...");
       UserAccount toBeWrittenToDb = cache.getLruData();
