@@ -151,7 +151,7 @@ public class LruCache {
       setHead(old);
     } else {
       var newNode = new Node(userId, userAccount);
-      if (capacity <= 0) {
+      if (isDisabled()) {
         return;
       } /* prevents end.userId from crashing due to NullPointerException */
       if (cache.size() >= capacity) {
@@ -187,6 +187,11 @@ public class LruCache {
       LOGGER.info("# {} has been updated! " + "Removing older version from cache...", userId);
       remove(toBeRemoved);
     }
+  }
+
+  /** checks whether the cache capacity is 0 or not. */
+  boolean isDisabled() {
+    return capacity <= 0;
   }
 
   /**
